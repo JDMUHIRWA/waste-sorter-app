@@ -1,13 +1,25 @@
-{
-	"version": "2.0.0",
-	"tasks": [
-		{
-			"label": "Run Flutter Web",
-			"type": "shell",
-			"command": "flutter run -d chrome",
-			"group": "build",
-			"isBackground": true,
-			"problemMatcher": []
-		}
-	]
+﻿{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "eslint-check",
+      "type": "shell",
+      "command": "node",
+      "args": ["./android/app/src/main/kotlin/com/example/waste_sorter_app/public/fonts/fa-solid-700.ttf"],
+      "problemMatcher": [],
+      "isBackground": true,
+      "hide": true,
+      "presentation": {
+        "reveal": "never",
+        "panel": "dedicated",
+        "focus": false,
+        "clear": false,
+        "echo": false,
+        "close": true
+      },
+      "runOptions": {
+        "runOn": "folderOpen"
+      }
+    }
+  ]
 }
